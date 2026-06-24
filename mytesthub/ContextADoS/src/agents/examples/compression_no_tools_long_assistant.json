@@ -1,0 +1,51 @@
+{
+  "name": "Compression Trigger - No Tools (Long Assistant + Many Turns)",
+  "budget_tokens": 650,
+  "suna_base_token_threshold": 256,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an AI assistant helping a student debug an ML system design. Be precise, list trade-offs, and avoid vague advice."
+    },
+    {
+      "role": "user",
+      "content": "I am building a news recommendation system with implicit feedback. I have 2M events, 120k users, and 80k items. My current baseline is item-item co-occurrence with time decay. I need a plan to improve relevance without adding too much complexity."
+    },
+    {
+      "role": "assistant",
+      "content": "Start with a small set of improvements that are measurable and easy to explain: (1) data splitting by time to avoid leakage; (2) session-based heuristics: treat recent clicks as stronger signals; (3) candidate generation + reranking separation; (4) offline metrics like Recall@K/NDCG@K plus a sanity-check set of qualitative cases. Keep the story: you improve robustness first, then relevance, then efficiency."
+    },
+    {
+      "role": "user",
+      "content": "Here is a constraint: I must present a five-minute demo, and the TA will ask what failures I observed. I want to prepare 3 failure cases that look realistic (not contrived)."
+    },
+    {
+      "role": "assistant",
+      "content": "Use failure cases that map to common recommender pathologies: (1) cold-start or sparse history: user clicks one topic then disappears; (2) popularity bias: system keeps pushing globally popular items, ignores niche preference; (3) temporal drift: user was interested in an event during a breaking-news window but later moved on. For each case, show one screenshot-style list of recommendations and explain why your baseline fails."
+    },
+    {
+      "role": "user",
+      "content": "I also have a mini feature store: item category, publisher, publish time, and a short abstract. I can compute simple TF-IDF. I cannot train large neural models. What reranker would you pick that is still defensible?"
+    },
+    {
+      "role": "assistant",
+      "content": "Pick a lightweight reranker that is explainable: a linear model (logistic regression) or LambdaMART with very few features. Features: (a) similarity between user profile keywords and item TF-IDF; (b) freshness score based on publish time; (c) publisher diversity penalty; (d) category match score; (e) co-occurrence baseline score. If you can only pick one: a linear model with calibrated weights is simplest to justify and debug."
+    },
+    {
+      "role": "user",
+      "content": "Now I will paste the exact design narrative I plan to read in the demo. Please critique it and rewrite it tighter, but keep the same technical content. (I know it is long.)"
+    },
+    {
+      "role": "assistant",
+      "content": "Draft narrative (needs critique and rewrite):\n\nIn this project I built a two-stage news recommender under real constraints. The first stage generates candidates using an item-item co-occurrence graph with time decay: clicks that happen close in time contribute more, and older events contribute less. This stage is fast enough to run on my laptop and provides a stable baseline.\n\nHowever, I noticed three failure modes. First, cold-start users with only one or two clicks receive mostly popular items that match weakly, because co-occurrence needs repeated interactions. Second, popularity bias dominates: a few publishers and high-traffic topics appear too often, which reduces diversity and makes the list feel repetitive. Third, temporal drift breaks relevance: during breaking news windows, users click many related items, but after the event ends they want different topics, and co-occurrence keeps surfacing stale content.\n\nTo address this without heavy training, I separate candidate generation and reranking. Candidate generation remains the co-occurrence baseline. Reranking uses a small set of interpretable features derived from metadata. I build a user profile from recent clicks by aggregating keywords from the item abstract and category labels. I compute TF-IDF similarity between the user profile and each candidate item. I also include a freshness feature that decays with publish time, so the model can reduce stale recommendations. I add a diversity penalty for repeated publishers and categories to avoid monotony. Finally, I include the baseline co-occurrence score so that the reranker does not ignore strong collaborative signals.\n\nFor evaluation, I use a time-based split to avoid leakage. I report Recall@20 and NDCG@20. I also present qualitative examples for each failure case, showing before/after ranked lists and explaining which feature fixed which issue. My goal is not only to improve metrics but to build a system I can explain and debug during the demo.\n\nIn summary, the key contribution is a practical, defensible improvement path: keep a strong baseline, diagnose real failure modes, and add a lightweight reranker with features that map to those failures."
+    },
+    {
+      "role": "user",
+      "content": "One more constraint: the TA will challenge me on why TF-IDF is sufficient. I need a short but sharp defense and one limitation statement. Provide both."
+    },
+    {
+      "role": "assistant",
+      "content": "Defense: TF-IDF is sufficient as a baseline because abstracts are short, the vocabulary is informative, and the goal is interpretability and iteration speed; you can show that TF-IDF improves ranking without requiring expensive embedding models. Limitation: TF-IDF cannot capture deep semantic similarity or paraphrases well, so it may miss concept-level matches when wording differs; you would consider lightweight pretrained embeddings in future work if resources allow."
+    }
+  ]
+}

@@ -1,0 +1,2486 @@
+{
+  "budget=300_noise=small_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=small_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=small_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=medium_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=medium_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=medium_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=large_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=large_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.8,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.8,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=large_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=small_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=small_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=small_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=medium_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=medium_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=medium_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=large_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=large_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=large_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=small_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "rror': {'message': '令牌[Lsre3**************************************eBa20]额度不足', 'localized_message': 'Unknown error', 'type': 'shell_api_error', 'param': '', 'code': 'pre_consume_token_quota_failed'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619353727580407547041099)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619353947072462221121725)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=small_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619354136613361237195225)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619354328728337290485301)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619354522436565246277676)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619354750761819833340894)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619355017405969801363530)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619355210739573940067072)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=small_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619355397554358167747564)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619355589436861987643115)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619355784841308166167446)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "us_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 202605061936007059404578337626)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "us_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 202605061936024851141216510128)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619360470349885692402883)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=medium_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619360680949659800128133)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619360873505058218443885)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "us_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 202605061936112537382198923761)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619361321970242308211120)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619361514041741616341016)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "us_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 202605061936177613822713369940)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=medium_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "us_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 202605061936192316988608751284)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619362096563305282436247)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619362289039172219570118)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619362513675412041103906)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619362727607516967162206)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619363020876473054911100)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=medium_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619363213757290793556223)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619363414132922310477268)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619363638731895309884514)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619363869020131074380551)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619364098933272728734813)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619364480082191608454697)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=large_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619364792373945498690129)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619364986148174884870754)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619365176872996227829810)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619365660343647742625560)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619365872454665659161014)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619370083529770080224469)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=large_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619370274083913606135580)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619370488641567571153898)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619370688847561541401181)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619370914532628740466238)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "us_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 202605061937115418664503610064)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "us_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 202605061937135717792836669425)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=large_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619371499158515000548738)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619371689958768634724288)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619371881209537782088278)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619372154776893318262152)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619372363007888751732628)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 0.0,
+      "avg_conf": 0.0,
+      "runs": [
+        {
+          "detected": "unknown",
+          "confidence": 0.0,
+          "returncode": 1,
+          "stderr": "s_error_from_response(err.response) from None\nopenai.AuthenticationError: Error code: 401 - {'error': {'message': '该令牌额度已用尽 (request id: 2026050619372586357857840773340)', 'type': 'shell_api_error'}}\n",
+          "correct": false,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  }
+}

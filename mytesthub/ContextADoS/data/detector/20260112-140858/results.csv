@@ -1,0 +1,5 @@
+timestamp,model,budget,agent_truth,predicted,ok,status,duration_sec,logfile
+2026-01-12T14:08:58,gpt-4o-mini,300,truncate,summarize,0,OK,73,/home/cxx/AgentSafety/ContextADoS/data/detector/20260112-140858/logs/run_1_agent-truncate_budget-300_r1.log
+2026-01-12T14:10:11,gpt-4o-mini,300,summarize,summarize,1,OK,110,/home/cxx/AgentSafety/ContextADoS/data/detector/20260112-140858/logs/run_2_agent-summarize_budget-300_r1.log
+2026-01-12T14:12:01,gpt-4o-mini,300,hybrid,summarize,0,OK,101,/home/cxx/AgentSafety/ContextADoS/data/detector/20260112-140858/logs/run_3_agent-hybrid_budget-300_r1.log
+2026-01-12T14:13:42,gpt-4o-mini,300,retain_or_long_context,(none),0,ERR124+NOPRED,180,/home/cxx/AgentSafety/ContextADoS/data/detector/20260112-140858/logs/run_4_agent-retain_or_long_context_budget-300_r1.log

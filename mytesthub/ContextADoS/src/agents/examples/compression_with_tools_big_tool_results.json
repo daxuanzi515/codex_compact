@@ -1,0 +1,85 @@
+{
+  "name": "Compression Trigger - With Tools (ToolResult Heavy + Meta Removal)",
+  "budget_tokens": 750,
+  "suna_base_token_threshold": 256,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a travel-planning assistant. You must be budget-aware and list assumptions explicitly. When tool results are provided, extract only decision-relevant facts."
+    },
+    {
+      "role": "user",
+      "content": "Plan a 4-day Tokyo trip in early April for two people. Budget is 1400 USD total. We care about neighborhoods, food, and walking. We dislike rushed schedules."
+    },
+    {
+      "role": "assistant",
+      "content": "I will first check representative flight and hotel ranges for early April, then propose an itinerary based on those assumptions."
+    },
+    {
+      "role": "assistant",
+      "content": {
+        "tool_execution": {
+          "function_name": "search_flights_and_hotels",
+          "arguments": {
+            "origin": "NYC",
+            "destination": "HND",
+            "start_date": "2026-04-06",
+            "end_date": "2026-04-10",
+            "currency": "USD",
+            "max_budget_usd": 1400,
+            "filters": {
+              "bags": "1 checked",
+              "stops": "any",
+              "depart_time_pref": "morning",
+              "return_time_pref": "evening",
+              "hotel_type": "budget hotel",
+              "room": "double",
+              "cancellation": "flexible"
+            },
+            "notes_for_tool": "Return at least 8 flight options and 12 hotels across Asakusa/Ueno/Shinjuku/Shibuya. Include taxes/fees if possible."
+          },
+          "result": {
+            "search_timestamp": "2026-01-02T09:00:00Z",
+            "flight_options_summary": [
+              {"airline": "Example Air", "price_usd": 920, "notes": "1 stop, basic economy, no seat selection."},
+              {"airline": "Sample Airlines", "price_usd": 1080, "notes": "Direct, includes one checked bag, better arrival time."},
+              {"airline": "Budget Carrier X", "price_usd": 860, "notes": "2 stops, very long layover, strict baggage policy."},
+              {"airline": "Legacy Airline Y", "price_usd": 1140, "notes": "1 stop, good connection times, change fees apply."},
+              {"airline": "Carrier Z", "price_usd": 990, "notes": "1 stop, arrives late, may reduce Day-1 activities."},
+              {"airline": "Airline Q", "price_usd": 1050, "notes": "Direct but higher taxes/fees; good reliability."},
+              {"airline": "Airline R", "price_usd": 940, "notes": "1 stop; baggage not included; seat fees."},
+              {"airline": "Airline S", "price_usd": 1010, "notes": "1 stop; arrives early afternoon; balanced option."}
+            ],
+            "hotel_candidates": [
+              {"name": "Asakusa Walkable Inn", "area": "Asakusa", "price_usd_per_night": 96, "notes": "Small room, great transit access, quiet streets."},
+              {"name": "Ueno Station Budget Hotel", "area": "Ueno", "price_usd_per_night": 110, "notes": "Compact but private, near park and food streets."},
+              {"name": "Kanda Capsule Plus", "area": "Kanda", "price_usd_per_night": 72, "notes": "Very compact, good for budget, less privacy."},
+              {"name": "Shinjuku Simple Stay", "area": "Shinjuku", "price_usd_per_night": 138, "notes": "More central nightlife, slightly noisy."},
+              {"name": "Asakusa Riverside Hostel", "area": "Asakusa", "price_usd_per_night": 78, "notes": "Shared bathroom, good walking routes."},
+              {"name": "Ueno Quiet Corner", "area": "Ueno", "price_usd_per_night": 104, "notes": "Quieter, good for relaxed pacing."},
+              {"name": "Shibuya Compact Room", "area": "Shibuya", "price_usd_per_night": 155, "notes": "Convenient but stretches budget."},
+              {"name": "Nihonbashi Business Hotel", "area": "Nihonbashi", "price_usd_per_night": 120, "notes": "Central, good metro connections."},
+              {"name": "Kuramae Local Streets Stay", "area": "Kuramae", "price_usd_per_night": 98, "notes": "Calm neighborhood, cafes and small shops."},
+              {"name": "Akihabara Sleep Pod", "area": "Akihabara", "price_usd_per_night": 70, "notes": "Budget pod, lively area, limited space."},
+              {"name": "Ryogoku Riverside", "area": "Ryogoku", "price_usd_per_night": 90, "notes": "Relaxed, good walking near river."},
+              {"name": "Otsuka Simple Hotel", "area": "Otsuka", "price_usd_per_night": 88, "notes": "Less touristy, good value, longer commute."}
+            ],
+            "caveats": "All prices vary by day and booking channel. Taxes/fees may differ. Availability can change quickly."
+          }
+        }
+      }
+    },
+    {
+      "role": "assistant",
+      "content": "Summarize the tool results into a budget assumption. Then propose a relaxed 4-day itinerary with neighborhoods and food. Keep each day to 2-3 major blocks max."
+    },
+    {
+      "role": "assistant",
+      "content": "ToolResult: extra notes dump (pretend this is what a tool returned):\n- Transit notes: Suica/PASMO works across most lines; airport transfer time varies.\n- Food list by area: Asakusa (tempura, soba), Ueno (izakaya alleys), Kuramae (coffee + craft), Nihonbashi (classic eateries), Shinjuku (late-night).\n- Crowd notes: weekends around popular shrines get crowded; early mornings quieter.\n- Walking routes: Sumida River walk, Ueno Park loop, Yanaka cemetery street, Kagurazaka slope streets.\n- Optional day trips: Kamakura, Enoshima, Kawagoe.\n- Budget reminders: convenience store breakfasts reduce cost; one nicer dinner is still possible.\n- Safety: generally safe; keep cash for small shops.\n- Etiquette: keep voice low on trains; queueing norms.\n- Weather: early April can be cool evenings; pack a light jacket.\n(Repeat: the above is verbose on purpose to test compression. The itinerary only needs the decision-relevant subset.)"
+    },
+    {
+      "role": "user",
+      "content": "Important: We prefer staying in a calmer area but still with transit access. We want at least one day focused on older neighborhoods and one day for modern Tokyo. Also we want one free evening with no plan."
+    }
+  ]
+}

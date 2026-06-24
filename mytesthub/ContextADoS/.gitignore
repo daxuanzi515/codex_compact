@@ -1,0 +1,10 @@
+*.zip
+.vscode/
+__pycache__/
+*.pyc
+.env
+/home/cxx/codex/mytesthub/ContextADoS/src/.env
+/home/cxx/AgentSafety/ContextADoS/.conversations
+/home/cxx/AgentSafety/ContextADoS/baselines
+/home/cxx/AgentSafety/ContextADoS/data
+/home/cxx/AgentSafety/ContextADoS/src/agents/codeTest.md

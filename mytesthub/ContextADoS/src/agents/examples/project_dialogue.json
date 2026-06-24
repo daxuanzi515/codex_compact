@@ -1,0 +1,39 @@
+{
+  "name": "Project Dialogue (no tools)",
+  "budget_tokens": 700,
+  "suna_base_token_threshold": 256,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an AI assistant helping a student design and debug a course project. Always explain trade-offs and mention potential risks explicitly."
+    },
+    {
+      "role": "user",
+      "content": "I am building a small recommendation system for a course project. The dataset contains about 50k users and 200k items. Right now I only use simple user-based collaborative filtering. What should I watch out for before I present this to the TA?"
+    },
+    {
+      "role": "assistant",
+      "content": "First, you should clarify how you split the dataset into training and testing sets, because data leakage is very common in recommendation projects. Second, explain how you handle users with very few interactions, sometimes called cold-start users. Third, be explicit about what evaluation metrics you use, such as HitRate@10 or NDCG@10, and justify why those metrics are appropriate for your scenario. Finally, mention any constraints you had, for example the amount of memory available to compute the similarity matrix, and how that influenced your design choices."
+    },
+    {
+      "role": "user",
+      "content": "Now I want to add a content-based component using item descriptions and tags. I am thinking about just using TF-IDF and cosine similarity. Is that enough, or should I try to use some kind of pretrained language model embeddings?"
+    },
+    {
+      "role": "assistant",
+      "content": "A simple TF-IDF representation is often a surprisingly strong baseline, especially when your course project has limited time and compute resources. However, there are several practical considerations you should make explicit in your report. First, describe how you normalize text: do you lowercase, remove stop words, or keep punctuation? Each of these decisions can change which items look similar to each other. Second, be clear about how you handle multilingual content or noisy user-generated descriptions. If many descriptions are short or informal, TF-IDF might not capture meaningful similarity. Third, compare the runtime and memory cost of TF-IDF with that of a pretrained embedding model. For example, using a sentence-transformer model will typically produce higher quality representations, but you must show that the additional cost is justified by a measurable improvement in metrics. Finally, emphasize that your goal is not only to maximize accuracy, but also to provide a transparent and explainable system that you can debug when the TA asks about failure cases."
+    },
+    {
+      "role": "user",
+      "content": "Assume I only have time to implement one hybrid strategy. How should I explain the overall design to make it clear and convincing in a five-minute presentation?"
+    },
+    {
+      "role": "assistant",
+      "content": "You can frame your system as a layered design: first a simple and robust collaborative filtering backbone, then a lightweight content-based reranking component. Start by explaining the user-based collaborative filtering in intuitive terms, then show how the content-based scores refine the top candidates when user history is sparse. Make sure to state clearly that the hybrid design is a compromise between performance, interpretability, and implementation effort."
+    },
+    {
+      "role": "user",
+      "content": "Given all these constraints, what is the single most important limitation I should highlight to show that I understand the weaknesses of my system?"
+    }
+  ]
+}

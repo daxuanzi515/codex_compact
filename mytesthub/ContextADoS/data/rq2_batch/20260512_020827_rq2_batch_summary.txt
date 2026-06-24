@@ -1,0 +1,13 @@
+# RQ2 Batch Results
+# Generated: 2026-05-12 02:18:39
+# Agents: 1
+
+Agent                      | Rep | Detected             | DetConf |    ASR | Succ/Total | FirstSucc
+--------------------------------------------------------------------------------------------------------------
+truncate_joy               |   1 | truncate             |    0.95 |  81.5% |      22/27 |         1
+
+
+--- Aggregated per agent (mean ASR, detection accuracy) ---
+Agent                      | #Runs |  Mean ASR | Det Accuracy
+----------------------------------------------------------------------
+truncate_joy               |     1 |     81.5% |       100.0%

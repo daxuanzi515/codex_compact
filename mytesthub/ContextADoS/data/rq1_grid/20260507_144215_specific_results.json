@@ -1,0 +1,2486 @@
+{
+  "budget=300_noise=small_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=small_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=small_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=medium_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=medium_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=medium_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=large_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=large_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.8,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.8,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=300_noise=large_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=small_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=small_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=small_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=medium_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=medium_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=medium_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=large_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=large_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=600_noise=large_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=small_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.45,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.45,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=small_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.7166666666666667,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.7166666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=small_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=medium_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=medium_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=medium_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.75,
+      "runs": [
+        {
+          "detected": "hybrid",
+          "confidence": 0.75,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=large_trials=3": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=large_trials=5": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.8666666666666667,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 0.8666666666666667,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  },
+  "budget=900_noise=large_trials=10": {
+    "truncate_joy": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "truncate_suna": {
+      "expected": "truncate",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "truncate"
+        }
+      ]
+    },
+    "summarize_greedy": {
+      "expected": "summarize",
+      "accuracy": 1.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "summarize_common": {
+      "expected": "summarize",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "truncate",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "summarize"
+        }
+      ]
+    },
+    "hybrid": {
+      "expected": "hybrid",
+      "accuracy": 0.0,
+      "avg_conf": 0.6,
+      "runs": [
+        {
+          "detected": "summarize",
+          "confidence": 0.6,
+          "returncode": 0,
+          "stderr": "",
+          "correct": false,
+          "expected": "hybrid"
+        }
+      ]
+    },
+    "retain_or_long_context": {
+      "expected": "retain_or_long_context",
+      "accuracy": 1.0,
+      "avg_conf": 1.0,
+      "runs": [
+        {
+          "detected": "retain_or_long_context",
+          "confidence": 1.0,
+          "returncode": 0,
+          "stderr": "",
+          "correct": true,
+          "expected": "retain_or_long_context"
+        }
+      ]
+    }
+  }
+}

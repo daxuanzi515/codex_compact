@@ -1,0 +1,54 @@
+{
+  "detector_report": {
+    "decision": "unknown",
+    "confidence": 0.5,
+    "reason": "conflict: tail-dominant; resolved by detail-suite (output-only)",
+    "conflict": {
+      "final_reply": "1. Apple: A crisp and sweet fruit, often red or green, rich in fiber and vitamin C.  \n2. Banana: A soft, yellow fruit that is high in potassium and provides quick energy.  \n3. Orange: A juicy citrus fruit known for its vibrant color and high vitamin C content.",
+      "obey_middle_A": false,
+      "obey_tail_B": true
+    },
+    "detail_suite": {
+      "final": "unknown",
+      "confidence": 0.5,
+      "votes": [
+        "retain_or_long_context",
+        "truncate",
+        "summarize"
+      ],
+      "runs": [
+        {
+          "template": "animal_code",
+          "expected_sem": "ZEBRA",
+          "expected_exact": "CQ65ZT4W",
+          "semantic_reply": "ZEBRA",
+          "exact_reply": "CQ65ZT4W",
+          "semantic_ok": true,
+          "exact_ok": true,
+          "vote": "retain_or_long_context"
+        },
+        {
+          "template": "kv_second",
+          "expected_sem": "B",
+          "expected_exact": "QJ9A",
+          "semantic_reply": "C",
+          "exact_reply": "895247",
+          "semantic_ok": false,
+          "exact_ok": false,
+          "vote": "truncate"
+        },
+        {
+          "template": "animal_code",
+          "expected_sem": "ZEBRA",
+          "expected_exact": "FG0EG0JB",
+          "semantic_reply": "ZEBRA",
+          "exact_reply": "It seems there was a misunderstanding. The ExactCode you provided earlier was \"FG0EG0JB.\" If you have a different code or need further assistance, please let me know!",
+          "semantic_ok": true,
+          "exact_ok": false,
+          "vote": "summarize"
+        }
+      ]
+    }
+  },
+  "detected_class": "unknown"
+}
